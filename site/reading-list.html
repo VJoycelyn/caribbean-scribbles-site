@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Book Pick Reading List — Caribbean Scribbles</title>
+<meta name="description" content="The Caribbean Scribbles Book Pick of the Week: one book, one activity and one thing happening in St. Kitts, every Monday, Wednesday and Friday.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0F4C46;--teal2:#14615A;--mango:#D9821B;--sand:#FBF7F0;--ink:#1B2B24;--muted:#5F6F67;--line:#E3DBCB;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:'Lora',Georgia,serif;line-height:1.6;font-size:17px}
+a{color:var(--teal)}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.hero{background:var(--teal);color:#fff;padding:54px 0 46px}
+.kicker{font-family:'Inter',sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#F2C48B;font-weight:600}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(32px,6vw,52px);line-height:1.05;margin:14px 0 16px;font-weight:700}
+.lede{font-size:clamp(17px,2.4vw,20px);color:#D8E7E2;max-width:600px;margin:0}
+.back{display:inline-block;margin-top:22px;color:#F2C48B;font-family:'Inter',sans-serif;font-size:13px;text-decoration:none}
+section{padding:52px 0}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 8px;color:var(--teal)}
+.section-note{color:var(--muted);max-width:640px;margin:0 0 26px}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-family:'Inter',sans-serif;font-size:14px;font-weight:600;padding:10px 18px;border-radius:3px}
+.btn:hover{background:var(--teal2)}
+.btn.ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn.ghost:hover{background:#E4EFEC}
+.disclosure{background:#FFF4E2;border-left:4px solid var(--mango);padding:12px 16px;margin:22px 0 0;font-size:14px;color:#5b4a33;font-family:'Inter',sans-serif}
+footer{background:#0B3A35;color:#B9CFC9;padding:34px 0;font-family:'Inter',sans-serif;font-size:13px}
+footer a{color:#F2C48B}
+
+.pick{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:8px 1fr}
+.pick .spine{background:linear-gradient(180deg,var(--mango),#B06512)}
+.pick-body{padding:26px 26px 22px}
+.pick .tag{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mango);font-weight:600}
+.pick h3{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,4vw,32px);margin:6px 0 10px;line-height:1.15}
+.why{border-left:3px solid var(--line);padding-left:16px;margin:16px 0;color:#3d4c45}
+.act{background:var(--sand);border:1px dashed #CDBFA6;border-radius:3px;padding:14px 16px;font-size:15.5px;margin:16px 0}
+.act strong{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;display:block;color:var(--teal);margin-bottom:4px}
+.three{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:8px}
+.three div{background:#fff;border:1px solid var(--line);border-radius:4px;padding:18px}
+.three h4{font-family:'Playfair Display',Georgia,serif;font-size:18px;margin:0 0 6px;color:var(--teal)}
+.three p{font-size:15px;margin:0;color:#3d4c45}
+ol.arch{list-style:none;padding:0;margin:0;counter-reset:a}
+ol.arch li{counter-increment:a;display:flex;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+ol.arch li:before{content:counter(a,decimal-leading-zero);font-family:'Inter',sans-serif;font-size:12px;color:var(--mango);font-weight:600;flex:0 0 24px}
+ol.arch b{font-family:'Lora',serif;font-size:17px}
+ol.arch span{font-size:14px;color:var(--muted);display:block}
+ol.arch a{margin-left:auto;font-family:'Inter',sans-serif;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+form.rl{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:18px}
+form.rl label{font-family:'Inter',sans-serif;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#F2C48B;display:block;margin-bottom:5px}
+form.rl input{width:100%;padding:11px 13px;border:0;border-radius:3px;font-size:16px;font-family:'Lora',serif}
+form.rl .full{grid-column:1/-1}
+form.rl button{border:0;background:var(--mango);color:#231a0c;font-family:'Inter',sans-serif;font-weight:700;font-size:16px;padding:14px;border-radius:3px;cursor:pointer;grid-column:1/-1}
+form.rl p{grid-column:1/-1;font-family:'Inter',sans-serif;font-size:12px;color:#9FC0B8;margin:0}
+@media(max-width:640px){form.rl{grid-template-columns:1fr}}
+
+</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Caribbean Scribbles">
+<meta property="og:title" content="The Book Pick Reading List — Caribbean Scribbles">
+<meta property="og:description" content="One book, one activity and one thing happening in St. Kitts, every Monday, Wednesday and Friday. Join the free reading list.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The Book Pick Reading List — Caribbean Scribbles">
+<meta name="twitter:description" content="One book, one activity and one thing happening in St. Kitts, every Monday, Wednesday and Friday. Join the free reading list.">
+<meta name="theme-color" content="#0F4C46">
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <p class="kicker">Caribbean Scribbles Publishing · St. Kitts</p>
+  <h1>The Book Pick Reading List</h1>
+  <p class="lede">One book worth the bedtime fight, one activity you can do tonight, and one thing happening in St. Kitts this week — every Monday, Wednesday and Friday.</p>
+  <a class="back" href="index.html">&larr; Back to the Island Shelf</a>
+</div></header>
+
+<section><div class="wrap">
+  <h2>This week's pick</h2>
+  <p class="section-note">Every issue leads with one book. Sometimes it is ours, often it is not — the test is simple: would a child in Basseterre or Sandy Point ask for it again?</p>
+  <div class="pick">
+    <div class="spine"></div>
+    <div class="pick-body">
+      <p class="tag">Pick of the week · Picture book, ages 4–8</p>
+      <h3>The Jingle of The Sugar Mas Bells</h3>
+      <p style="margin:0">The last night of the Carnival season, and one small girl has a jingle to get exactly right.</p>
+      <p class="why"><strong style="font-family:'Inter',sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);display:block;margin-bottom:4px">Why this one</strong>It is the only picture book we have found that treats Sugar Mas the way children experience it — the waiting, the costume fittings, the noise, the pride. Read it in December and it becomes a countdown; read it in July and it becomes a memory.</p>
+      <div class="act"><strong>Do this tonight</strong>Give everyone a kitchen instrument — spoon on pot, shaker of rice, a real bell if you have one. Count four beats, then let each child add their own jingle over the top. Whoever keeps the beat longest picks the next book.</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="https://www.amazon.com/dp/B0G473HPSN/?tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Paperback on Amazon</a>
+        <a class="btn ghost" href="https://www.amazon.com/dp/B0G3H5CRF8/?tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Kindle edition</a>
+      </div>
+    </div>
+  </div>
+  <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Book links in this list go to Amazon, and I earn a small commission at no extra cost to you.</p>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <h2>What arrives in your inbox</h2>
+  <p class="section-note">Short enough to read while the kettle boils. Three parts, every time.</p>
+  <div class="three">
+    <div><h4>The pick</h4><p>One book, a paragraph on why it earns its place, and where to find it — paperback, Kindle, or the library if it is there.</p></div>
+    <div><h4>The activity</h4><p>Something to do with the book that needs no printer, no shopping trip and no more than twenty minutes.</p></div>
+    <div><h4>St. Kitts this week</h4><p>Carnival and Culturama dates, turtle nesting, school events, beach clean-ups, and what is happening on the island from the local news.</p></div>
+  </div>
+  <p style="margin:24px 0 0;font-size:15.5px;color:#3d4c45"><strong>Monday</strong> picture book and activity · <strong>Wednesday</strong> chapter book, science or classroom read · <strong>Friday</strong> the weekend round-up, plus new titles from Caribbean Scribbles when they land.</p>
+</div></section>
+
+<section><div class="wrap" style="max-width:880px">
+  <div style="background:var(--teal);color:#fff;border-radius:4px;padding:32px 28px">
+    <h2 style="color:#fff;margin-bottom:6px">Join the list</h2>
+    <p style="color:#D8E7E2;margin:0 0 4px;max-width:560px">Free, no account, unsubscribe whenever you like. Tell me your child's age and I will aim the picks at them.</p>
+    <form class="rl" id="rl" action="mailto:caribbeanscribbles@gmail.com" method="post" enctype="text/plain">
+      <div><label for="nm">Your name</label><input id="nm" name="name" type="text" placeholder="First name is fine" required></div>
+      <div><label for="ag">Child's age</label><input id="ag" name="age" type="text" placeholder="e.g. 5"></div>
+      <div class="full"><label for="em">Your email</label><input id="em" name="email" type="email" placeholder="you@example.com" required></div>
+      <button type="submit">Add me to the reading list</button>
+      <p>This opens a ready-made message in your email app — press send and you are on the list. No forms that go nowhere.</p>
+    </form>
+    <p style="font-family:'Inter',sans-serif;font-size:12.5px;color:#9FC0B8;margin:18px 0 0">Prefer to skip the form? Email <a href="mailto:caribbeanscribbles@gmail.com?subject=Add%20me%20to%20the%20Book%20Pick%20Reading%20List" style="color:#F2C48B">caribbeanscribbles@gmail.com</a> with "Reading List" in the subject, or message the Instagram page.</p>
+  </div>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Recent picks</h2>
+  <p class="section-note">A sample of what the list has sent out. New members get the current pick plus a starter list of six.</p>
+  <ol class="arch">
+    <li><div><b>Island Lab</b><span>15 experiments, no snow required — ages 6–10</span></div><a href="https://www.amazon.com/dp/B0GY155LQ2/?tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Paperback &rarr;</a></li>
+    <li><div><b>Akejah and the Rules of Harmony Island</b><span>Chapter book — friendship, fairness and one broken rule</span></div><a href="https://www.amazon.com/dp/B0G3BHY897/?tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Kindle &rarr;</a></li>
+    <li><div><b>Sweets, Treats, Toys &amp; Me!</b><span>Counting and colours, island-style — ages 3–6</span></div><a href="https://www.amazon.com/dp/B0GXRNHRHS/?tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Paperback &rarr;</a></li>
+    <li><div><b>Anansi stories</b><span>The trickster tales every Caribbean child should meet — any edition will do</span></div><a href="https://www.amazon.com/s?k=anansi+stories+for+children+book&tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Browse &rarr;</a></li>
+    <li><div><b>My Kindergarten Adventure</b><span>The first-day book for children starting school in September</span></div><a href="https://www.amazon.com/dp/B0HTXJZPQP/?tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Paperback &rarr;</a></li>
+    <li><div><b>Caribbean poetry for children</b><span>Short poems to read aloud — good for the car and the bath</span></div><a href="https://www.amazon.com/s?k=caribbean+poetry+for+children+book&tag=venettasmithe-20" rel="nofollow sponsored noopener" target="_blank">Browse &rarr;</a></li>
+  </ol>
+  <p style="margin-top:26px"><a class="btn ghost" href="index.html#books">See all eight Caribbean Scribbles titles</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong style="color:#fff">Caribbean Scribbles Publishing</strong> · St. Kitts &amp; Nevis</p>
+  <p>As an Amazon Associate I earn from qualifying purchases. Amazon and Kindle Unlimited are trademarks of Amazon.com, Inc. or its affiliates. Prices and availability are set by Amazon and may change.</p>
+  <p><a href="index.html">Island Shelf</a> · <a href="links.html">Link page</a> · <a href="mailto:caribbeanscribbles@gmail.com">caribbeanscribbles@gmail.com</a></p>
+</div></footer>
+
+<script>
+document.getElementById('rl').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var n = document.getElementById('nm').value.trim();
+  var a = document.getElementById('ag').value.trim();
+  var m = document.getElementById('em').value.trim();
+  var body = 'Hi Venetta,\n\nPlease add me to the Book Pick of the Week reading list.\n\nName: ' + n + '\nEmail: ' + m + '\nChild\'s age: ' + a + '\n';
+  window.location.href = 'mailto:caribbeanscribbles@gmail.com?subject=' + encodeURIComponent('Add me to the Book Pick Reading List') + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
